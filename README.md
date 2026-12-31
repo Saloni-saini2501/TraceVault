@@ -79,7 +79,7 @@ TraceVault/
 
 ## Developer
 
-**Saloni Saini**  
+ Saloni   
 B.Tech, Information Technology  
 National Institute of Technology, Srinagar  
 
