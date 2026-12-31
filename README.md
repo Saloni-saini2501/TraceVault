@@ -60,13 +60,29 @@ TraceVault/
 └── .gitignore
 ```
 
-## Author
+### 1. Main Dashboard
+
+<img width="1242" height="648" alt="image" src="https://github.com/user-attachments/assets/d0d76fa6-061d-41d6-b4b3-c5665e116ca4" />
+
+
+### 2. Evidence Upload and Hash Generation
+<img width="1224" height="640" alt="image" src="https://github.com/user-attachments/assets/1be3f8c9-3fe5-4f68-a937-a23fb26fa206" />
+
+
+### 3. Integrity Verification
+<img width="1183" height="633" alt="image" src="https://github.com/user-attachments/assets/98ce2c68-619b-487b-aba0-340f42839bd2" />
+
+
+### 4. Audit History
+<img width="1270" height="646" alt="image" src="https://github.com/user-attachments/assets/7dee608d-9447-4c94-9e3a-b3d164b74b0e" />
+
+
+## Developer
+
 **Saloni Saini**  
-B.Tech – Information Technology  
-NIT Srinagar
+B.Tech, Information Technology  
+National Institute of Technology, Srinagar  
 
-GitHub: https://github.com/Saloni-saini2501
-
----
+[GitHub Profile](https://github.com/Saloni-saini2501)
 
 *TraceVault is an academic and portfolio project demonstrating file integrity verification using cryptographic hashing. It is not a certified digital-forensics platform.*
