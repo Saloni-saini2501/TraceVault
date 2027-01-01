@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import axios from "axios";
 import {
@@ -9,7 +8,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://tracevault-vquy.onrender.com/api";
 
 function App() {
   const [active, setActive] = useState("Overview");
@@ -836,7 +835,7 @@ function App() {
                 <ShieldCheck size={21} />
                 <div>
                   <strong>Backend API</strong>
-                  <p>http://localhost:5000</p>
+                  <p>https://tracevault-vquy.onrender.com</p>
                 </div>
               </div>
 
@@ -852,4 +851,3 @@ function App() {
 }
 
 export default App;
-
